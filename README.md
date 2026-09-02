@@ -4,6 +4,8 @@ I ran an independent test of the **CUDA Agent** paper's released artifacts on
 hardware the authors never evaluated: an NVIDIA DGX Spark (GB10, sm_121,
 aarch64, unified memory).
 
+**Full study, data, and reproduction assets:** https://github.com/NathanMaine/cuda-agent-scaffold-test
+
 - Paper under test: CUDA Agent: Large-Scale Agentic RL for High-Performance CUDA
   Kernel Generation (ByteDance Seed + Tsinghua AIR, SIA-Lab),
   arXiv:2602.24286, https://arxiv.org/abs/2602.24286
