@@ -1,0 +1,22 @@
+{
+ "task": "51_Argmax_over_a_dimension.py",
+ "seed": 42,
+ "method": "cuda_events, warmup 10, 3 reps x 100 iters (Phase 1 method)",
+ "torch": "2.11.0+cu130",
+ "cuda": "13.0",
+ "gpu": "NVIDIA GB10",
+ "measured_ts": "2026-09-01T14:21:48-0500",
+ "max_abs_diff": 3202.0,
+ "eager_ms": [
+  43.211708984375,
+  43.2487109375,
+  43.2922265625
+ ],
+ "kernel_ms": [
+  81.8577490234375,
+  82.251123046875,
+  82.338515625
+ ],
+ "eager_mean_ms": 43.25088216145833,
+ "kernel_mean_ms": 82.14912923177083
+}

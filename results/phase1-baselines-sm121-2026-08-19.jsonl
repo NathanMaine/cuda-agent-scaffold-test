@@ -1,0 +1,11 @@
+{"task": "1_Square_matrix_multiplication_.py", "eager_ms": [7.547175903320312, 7.580419311523437, 7.61945556640625], "compile_wall_s": 1.66, "max_abs_diff": 0.0, "compile_ms": [7.616690673828125, 7.666106567382813, 7.678151245117188]}
+{"task": "11_4D_tensor_matrix_multiplication.py", "eager_ms": [29.737333984375, 29.84762939453125, 29.924130859375], "compile_wall_s": 0.37, "max_abs_diff": 0.0, "compile_ms": [29.9526513671875, 29.9950732421875, 30.05115478515625]}
+{"task": "21_Sigmoid.py", "eager_ms": [52.9163525390625, 52.9144580078125, 52.927265625], "compile_wall_s": 1.52, "max_abs_diff": 1.1920928955078125e-07, "compile_ms": [51.52259765625, 51.2357958984375, 51.2376904296875]}
+{"task": "31_ELU.py", "eager_ms": [52.9824658203125, 53.03169921875, 53.027548828125], "compile_wall_s": 1.47, "max_abs_diff": 0.0, "compile_ms": [51.850888671875, 51.2068798828125, 51.228671875]}
+{"task": "41_Max_Pooling_1D.py", "eager_ms": [54.346904296875, 54.193173828125, 54.2590966796875], "compile_wall_s": 1.35, "max_abs_diff": 0.0, "compile_ms": [26.17900634765625, 26.16916259765625, 26.20860107421875]}
+{"task": "51_Argmax_over_a_dimension.py", "eager_ms": [43.8425048828125, 43.91685546875, 43.896552734375], "compile_wall_s": 3.56, "max_abs_diff": 0.0, "compile_ms": [44.7660400390625, 44.7844384765625, 44.8140625]}
+{"task": "61_conv_transposed_3D__square_input__square_kernel.py", "eager_ms": [23.17095703125, 23.16621826171875, 23.18365966796875], "compile_wall_s": 0.62, "max_abs_diff": 0.0, "compile_ms": [23.16025146484375, 23.18941162109375, 23.2018798828125]}
+{"task": "71_conv_transposed_2D__asymmetric_input__square_kernel.py", "eager_ms": [15.534444580078125, 15.582935791015625, 15.563665771484375], "compile_wall_s": 0.86, "max_abs_diff": 0.0, "compile_ms": [20.172330322265626, 20.2236474609375, 20.15735595703125]}
+{"task": "81_conv_transposed_2D_asymmetric_input_square_kernel___dilated____padded____strided__.py", "eager_ms": [12.31459228515625, 12.31018798828125, 12.312469482421875], "compile_wall_s": 0.84, "max_abs_diff": 0.0, "compile_ms": [12.593536376953125, 12.579031982421874, 12.584599609375]}
+{"task": "91_cumsum_reverse.py", "eager_ms": [113.81912109375, 113.893974609375, 113.885947265625], "compile_wall_s": 1.92, "max_abs_diff": 0.072265625, "compile_ms": [73.35306640625, 73.3900830078125, 73.465517578125]}
+PHASE1_DONE

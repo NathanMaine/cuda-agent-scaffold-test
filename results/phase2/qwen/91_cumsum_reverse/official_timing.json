@@ -1,0 +1,22 @@
+{
+ "task": "91_cumsum_reverse.py",
+ "seed": 42,
+ "method": "cuda_events, warmup 10, 3 reps x 100 iters (Phase 1 method)",
+ "torch": "2.11.0+cu130",
+ "cuda": "13.0",
+ "gpu": "NVIDIA GB10",
+ "measured_ts": "2026-09-01T15:42:51-0500",
+ "max_abs_diff": 0.1865234375,
+ "eager_ms": [
+  112.644501953125,
+  112.6575,
+  112.787958984375
+ ],
+ "kernel_ms": [
+  75.4936962890625,
+  75.57091796875,
+  75.58908203125
+ ],
+ "eager_mean_ms": 112.69665364583334,
+ "kernel_mean_ms": 75.55123209635417
+}

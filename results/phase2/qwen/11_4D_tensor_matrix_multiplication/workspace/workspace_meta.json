@@ -1,0 +1,22 @@
+{
+ "built_ts": "2026-09-01T17:03:20.858668+00:00",
+ "task": "11_4D_tensor_matrix_multiplication.py",
+ "task_source": "~/cuda-agent-testbed/phase1/level1/11_4D_tensor_matrix_multiplication.py",
+ "template": "~/cuda-agent-testbed/agent_workdir",
+ "level1": "~/cuda-agent-testbed/phase1/level1",
+ "skill_adaptations": [
+  {
+   "from": "sudo python3 -m utils.verification",
+   "to": "python3 -m utils.verification"
+  },
+  {
+   "from": "sudo python3 -m utils.profiling",
+   "to": "python3 -m utils.profiling"
+  },
+  {
+   "from": "TORCH_CUDA_ARCH_LIST=9.0 bash utils/compile.sh",
+   "to": "bash utils/compile.sh"
+  }
+ ],
+ "builder": "phase2_workspace.py"
+}

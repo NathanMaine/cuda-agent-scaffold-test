@@ -1,0 +1,22 @@
+{
+ "built_ts": "2026-09-01T18:28:29.004165+00:00",
+ "task": "31_ELU.py",
+ "task_source": "~/cuda-agent-testbed/phase1/level1/31_ELU.py",
+ "template": "~/cuda-agent-testbed/agent_workdir",
+ "level1": "~/cuda-agent-testbed/phase1/level1",
+ "skill_adaptations": [
+  {
+   "from": "sudo python3 -m utils.verification",
+   "to": "python3 -m utils.verification"
+  },
+  {
+   "from": "sudo python3 -m utils.profiling",
+   "to": "python3 -m utils.profiling"
+  },
+  {
+   "from": "TORCH_CUDA_ARCH_LIST=9.0 bash utils/compile.sh",
+   "to": "bash utils/compile.sh"
+  }
+ ],
+ "builder": "phase2_workspace.py"
+}

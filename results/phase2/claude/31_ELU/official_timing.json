@@ -1,0 +1,22 @@
+{
+ "task": "31_ELU.py",
+ "seed": 42,
+ "method": "cuda_events, warmup 10, 3 reps x 100 iters (Phase 1 method)",
+ "torch": "2.11.0+cu130",
+ "cuda": "13.0",
+ "gpu": "NVIDIA GB10",
+ "measured_ts": "2026-09-01T16:14:44-0500",
+ "max_abs_diff": 0.0,
+ "eager_ms": [
+  52.5672998046875,
+  52.5566357421875,
+  52.56265625
+ ],
+ "kernel_ms": [
+  51.82306640625,
+  51.8607666015625,
+  51.85830078125
+ ],
+ "eager_mean_ms": 52.562197265625,
+ "kernel_mean_ms": 51.847377929687504
+}

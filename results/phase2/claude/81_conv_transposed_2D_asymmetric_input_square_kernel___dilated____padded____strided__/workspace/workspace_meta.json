@@ -1,0 +1,22 @@
+{
+ "built_ts": "2026-09-01T23:17:30.860873+00:00",
+ "task": "81_conv_transposed_2D_asymmetric_input_square_kernel___dilated____padded____strided__.py",
+ "task_source": "~/cuda-agent-testbed/phase1/level1/81_conv_transposed_2D_asymmetric_input_square_kernel___dilated____padded____strided__.py",
+ "template": "~/cuda-agent-testbed/agent_workdir",
+ "level1": "~/cuda-agent-testbed/phase1/level1",
+ "skill_adaptations": [
+  {
+   "from": "sudo python3 -m utils.verification",
+   "to": "python3 -m utils.verification"
+  },
+  {
+   "from": "sudo python3 -m utils.profiling",
+   "to": "python3 -m utils.profiling"
+  },
+  {
+   "from": "TORCH_CUDA_ARCH_LIST=9.0 bash utils/compile.sh",
+   "to": "bash utils/compile.sh"
+  }
+ ],
+ "builder": "phase2_workspace.py"
+}

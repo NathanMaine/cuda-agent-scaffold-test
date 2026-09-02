@@ -1,0 +1,37 @@
+=== RETIME qwen/11_4D_tensor_matrix_multiplication ===
+{"kernel_mean_ms": 19.201792399088543, "eager_mean_ms": 29.70926025390625, "max_abs_diff": 0.008026123046875, "error": null}
+=== RETIME qwen/1_Square_matrix_multiplication_ ===
+{"kernel_mean_ms": 3.6421305338541665, "eager_mean_ms": 7.775878702799479, "max_abs_diff": 0.057861328125, "error": null}
+=== RETIME qwen/21_Sigmoid ===
+{"kernel_mean_ms": 52.03765950520833, "eager_mean_ms": 52.689160156250004, "max_abs_diff": 1.1920928955078125e-07, "error": null}
+=== RETIME qwen/31_ELU ===
+{"kernel_mean_ms": 57.478173828125, "eager_mean_ms": 52.83096028645833, "max_abs_diff": 0.0, "error": null}
+=== RETIME qwen/41_Max_Pooling_1D ===
+{"kernel_mean_ms": 28.94801595052083, "eager_mean_ms": 54.29264973958333, "max_abs_diff": 0.0, "error": null}
+=== RETIME qwen/51_Argmax_over_a_dimension ===
+{"kernel_mean_ms": 77.64791666666666, "eager_mean_ms": 44.62803385416667, "max_abs_diff": 3202.0, "error": null}
+=== RETIME qwen/71_conv_transposed_2D__asymmetric_input__square_kernel ===
+{"kernel_mean_ms": 86.46536783854167, "eager_mean_ms": 15.325203450520831, "max_abs_diff": 2.3175315856933594, "error": null}
+=== RETIME qwen/81_conv_transposed_2D_asymmetric_input_square_kernel___dilated____padded____strided__ ===
+{"kernel_mean_ms": 223.20026692708333, "eager_mean_ms": 12.310788981119792, "max_abs_diff": 0.00013443827629089355, "error": null}
+=== RETIME qwen/91_cumsum_reverse ===
+{"kernel_mean_ms": 74.04347819010417, "eager_mean_ms": 113.178359375, "max_abs_diff": 0.1865234375, "error": null}
+=== RETIME claude/1_Square_matrix_multiplication_ ===
+{"kernel_mean_ms": 3.482965087890625, "eager_mean_ms": 7.87240966796875, "max_abs_diff": 0.057861328125, "error": null}
+=== RETIME claude/21_Sigmoid ===
+{"kernel_mean_ms": 52.24661783854166, "eager_mean_ms": 52.919238281249996, "max_abs_diff": 1.1920928955078125e-07, "error": null}
+=== RETIME claude/31_ELU ===
+{"kernel_mean_ms": 52.19029296875001, "eager_mean_ms": 52.945029296875, "max_abs_diff": 0.0, "error": null}
+=== RETIME claude/41_Max_Pooling_1D ===
+{"kernel_mean_ms": 26.22809977213542, "eager_mean_ms": 54.32833333333334, "max_abs_diff": 0.0, "error": null}
+=== RETIME claude/51_Argmax_over_a_dimension ===
+{"kernel_mean_ms": 46.23210774739584, "eager_mean_ms": 44.5676806640625, "max_abs_diff": 0.0, "error": null}
+=== RETIME claude/61_conv_transposed_3D__square_input__square_kernel ===
+{"kernel_mean_ms": 49.12630696614584, "eager_mean_ms": 23.149136555989582, "max_abs_diff": 0.0005059391260147095, "error": null}
+=== RETIME claude/71_conv_transposed_2D__asymmetric_input__square_kernel ===
+{"kernel_mean_ms": 10.97886027018229, "eager_mean_ms": 15.494656575520834, "max_abs_diff": 0.0005090236663818359, "error": null}
+=== RETIME claude/81_conv_transposed_2D_asymmetric_input_square_kernel___dilated____padded____strided__ ===
+{"kernel_mean_ms": 8.076821492513021, "eager_mean_ms": 12.154808349609375, "max_abs_diff": 0.00013443827629089355, "error": null}
+=== RETIME claude/91_cumsum_reverse ===
+{"kernel_mean_ms": 39.65946126302084, "eager_mean_ms": 112.84073242187499, "max_abs_diff": 0.0703125, "error": null}
+QUIESCENT_SWEEP_DONE 2026-09-01T19:04:41-0500

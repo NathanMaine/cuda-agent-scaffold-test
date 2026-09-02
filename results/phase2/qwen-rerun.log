@@ -1,0 +1,26 @@
+PHASE2_QWEN_RERUN_START 2026-09-01T13:09:52-0500
+=== RETRY TASK 21_Sigmoid.py ===
+{"task": "21_Sigmoid.py", "stop_reason": "cap_reached", "iterations": 8, "taskdir": "~/cuda-agent-testbed/phase2/results/qwen/21_Sigmoid"}
+=== EXIT 0 for 21_Sigmoid.py ===
+=== RETRY TASK 31_ELU.py ===
+{"task": "31_ELU.py", "stop_reason": "cap_reached", "iterations": 8, "taskdir": "~/cuda-agent-testbed/phase2/results/qwen/31_ELU"}
+=== EXIT 0 for 31_ELU.py ===
+=== RETRY TASK 41_Max_Pooling_1D.py ===
+{"task": "41_Max_Pooling_1D.py", "stop_reason": "cap_reached", "iterations": 8, "taskdir": "~/cuda-agent-testbed/phase2/results/qwen/41_Max_Pooling_1D"}
+=== EXIT 0 for 41_Max_Pooling_1D.py ===
+=== RETRY TASK 51_Argmax_over_a_dimension.py ===
+{"task": "51_Argmax_over_a_dimension.py", "stop_reason": "cap_reached", "iterations": 8, "taskdir": "~/cuda-agent-testbed/phase2/results/qwen/51_Argmax_over_a_dimension"}
+=== EXIT 0 for 51_Argmax_over_a_dimension.py ===
+=== RETRY TASK 61_conv_transposed_3D__square_input__square_kernel.py ===
+{"task": "61_conv_transposed_3D__square_input__square_kernel.py", "stop_reason": "cap_reached", "iterations": 8, "taskdir": "~/cuda-agent-testbed/phase2/results/qwen/61_conv_transposed_3D__square_input__square_kernel"}
+=== EXIT 0 for 61_conv_transposed_3D__square_input__square_kernel.py ===
+=== RETRY TASK 71_conv_transposed_2D__asymmetric_input__square_kernel.py ===
+{"task": "71_conv_transposed_2D__asymmetric_input__square_kernel.py", "stop_reason": "cap_reached", "iterations": 8, "taskdir": "~/cuda-agent-testbed/phase2/results/qwen/71_conv_transposed_2D__asymmetric_input__square_kernel"}
+=== EXIT 0 for 71_conv_transposed_2D__asymmetric_input__square_kernel.py ===
+=== RETRY TASK 81_conv_transposed_2D_asymmetric_input_square_kernel___dilated____padded____strided__.py ===
+{"task": "81_conv_transposed_2D_asymmetric_input_square_kernel___dilated____padded____strided__.py", "stop_reason": "cap_reached", "iterations": 8, "taskdir": "~/cuda-agent-testbed/phase2/results/qwen/81_conv_transposed_2D_asymmetric_input_square_kernel___dilated____padded____strided__"}
+=== EXIT 0 for 81_conv_transposed_2D_asymmetric_input_square_kernel___dilated____padded____strided__.py ===
+=== RETRY TASK 91_cumsum_reverse.py ===
+{"task": "91_cumsum_reverse.py", "stop_reason": "cap_reached", "iterations": 8, "taskdir": "~/cuda-agent-testbed/phase2/results/qwen/91_cumsum_reverse"}
+=== EXIT 0 for 91_cumsum_reverse.py ===
+PHASE2_QWEN_RERUN_DONE 9262s

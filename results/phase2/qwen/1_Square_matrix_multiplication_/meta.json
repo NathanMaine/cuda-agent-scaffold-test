@@ -1,0 +1,117 @@
+{
+ "task": "1_Square_matrix_multiplication_.py",
+ "driver": "qwen",
+ "served_model": "qwen38-27b-unsloth-nvfp4",
+ "endpoint": "http://127.0.0.1:8000/v1",
+ "start_ts": "2026-09-01T17:00:55.098874+00:00",
+ "cap": 8,
+ "wall_cap_s": 7200,
+ "temperature": 0.0,
+ "max_tokens": 8192,
+ "infra_restart": false,
+ "prereg": "preregistered/phase2-agent-runs-2026-08-31.md frozen at 9cba7d0",
+ "versions": {
+  "python": "3.12.3",
+  "torch": "2.11.0+cu130",
+  "cuda_runtime": "13.0",
+  "gpu": "NVIDIA GB10",
+  "nvcc": "error: [Errno 2] No such file or directory: 'nvcc'",
+  "ninja": "error: [Errno 2] No such file or directory: 'ninja'"
+ },
+ "endpoint_state_start": {
+  "ok": true,
+  "models": {
+   "object": "list",
+   "data": [
+    {
+     "id": "qwen38-27b-unsloth-nvfp4",
+     "object": "model",
+     "created": 1788282055,
+     "owned_by": "vllm",
+     "root": "unsloth/Qwen3.8-27B-NVFP4",
+     "parent": null,
+     "max_model_len": 262144,
+     "permission": [
+      {
+       "id": "modelperm-9a8fe9734c5b88ad",
+       "object": "model_permission",
+       "created": 1788282055,
+       "allow_create_engine": false,
+       "allow_sampling": true,
+       "allow_logprobs": true,
+       "allow_search_indices": false,
+       "allow_view": true,
+       "allow_fine_tuning": false,
+       "organization": "*",
+       "group": null,
+       "is_blocking": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "workspace_meta": {
+  "built_ts": "2026-09-01T17:00:55.675145+00:00",
+  "task": "1_Square_matrix_multiplication_.py",
+  "task_source": "~/cuda-agent-testbed/phase1/level1/1_Square_matrix_multiplication_.py",
+  "template": "~/cuda-agent-testbed/agent_workdir",
+  "level1": "~/cuda-agent-testbed/phase1/level1",
+  "skill_adaptations": [
+   {
+    "from": "sudo python3 -m utils.verification",
+    "to": "python3 -m utils.verification"
+   },
+   {
+    "from": "sudo python3 -m utils.profiling",
+    "to": "python3 -m utils.profiling"
+   },
+   {
+    "from": "TORCH_CUDA_ARCH_LIST=9.0 bash utils/compile.sh",
+    "to": "bash utils/compile.sh"
+   }
+  ],
+  "builder": "phase2_workspace.py"
+ },
+ "endpoint_state_before_official_timing": {
+  "ok": true,
+  "models": {
+   "object": "list",
+   "data": [
+    {
+     "id": "qwen38-27b-unsloth-nvfp4",
+     "object": "model",
+     "created": 1788282199,
+     "owned_by": "vllm",
+     "root": "unsloth/Qwen3.8-27B-NVFP4",
+     "parent": null,
+     "max_model_len": 262144,
+     "permission": [
+      {
+       "id": "modelperm-8ae366c0bdf918f5",
+       "object": "model_permission",
+       "created": 1788282199,
+       "allow_create_engine": false,
+       "allow_sampling": true,
+       "allow_logprobs": true,
+       "allow_search_indices": false,
+       "allow_view": true,
+       "allow_fine_tuning": false,
+       "organization": "*",
+       "group": null,
+       "is_blocking": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "stop_reason": "driver_declared_done",
+ "iterations_used": 3,
+ "compile_attempts": 3,
+ "verify_ever_passed": true,
+ "last_profiling_output": "Torch Baseline: 7456.224us, Torch Compile: 7513.598us, CUDA Extension: 3580.983us\n",
+ "wall_s": 144.9,
+ "end_ts": "2026-09-01T17:03:20.005011+00:00",
+ "official_timing": "ModuleNotFoundError: No module named 'cuda_extension'"
+}

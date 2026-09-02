@@ -1,0 +1,22 @@
+{
+ "task": "41_Max_Pooling_1D.py",
+ "seed": 42,
+ "method": "cuda_events, warmup 10, 3 reps x 100 iters (Phase 1 method)",
+ "torch": "2.11.0+cu130",
+ "cuda": "13.0",
+ "gpu": "NVIDIA GB10",
+ "measured_ts": "2026-09-01T16:45:42-0500",
+ "max_abs_diff": 0.0,
+ "eager_ms": [
+  54.2546826171875,
+  54.2612109375,
+  54.301171875
+ ],
+ "kernel_ms": [
+  26.1102099609375,
+  26.0848583984375,
+  26.12382568359375
+ ],
+ "eager_mean_ms": 54.27235514322916,
+ "kernel_mean_ms": 26.106298014322917
+}

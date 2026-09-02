@@ -1,0 +1,117 @@
+{
+ "task": "51_Argmax_over_a_dimension.py",
+ "driver": "qwen",
+ "served_model": "qwen38-27b-unsloth-nvfp4",
+ "endpoint": "http://127.0.0.1:8000/v1",
+ "start_ts": "2026-09-01T19:03:01.443005+00:00",
+ "cap": 8,
+ "wall_cap_s": 7200,
+ "temperature": 0.0,
+ "max_tokens": 8192,
+ "infra_restart": false,
+ "prereg": "preregistered/phase2-agent-runs-2026-08-31.md frozen at 9cba7d0",
+ "versions": {
+  "python": "3.12.3",
+  "torch": "2.11.0+cu130",
+  "cuda_runtime": "13.0",
+  "gpu": "NVIDIA GB10",
+  "nvcc": "error: [Errno 2] No such file or directory: 'nvcc'",
+  "ninja": "error: [Errno 2] No such file or directory: 'ninja'"
+ },
+ "endpoint_state_start": {
+  "ok": true,
+  "models": {
+   "object": "list",
+   "data": [
+    {
+     "id": "qwen38-27b-unsloth-nvfp4",
+     "object": "model",
+     "created": 1788289382,
+     "owned_by": "vllm",
+     "root": "unsloth/Qwen3.8-27B-NVFP4",
+     "parent": null,
+     "max_model_len": 262144,
+     "permission": [
+      {
+       "id": "modelperm-8f7290be591e3dca",
+       "object": "model_permission",
+       "created": 1788289382,
+       "allow_create_engine": false,
+       "allow_sampling": true,
+       "allow_logprobs": true,
+       "allow_search_indices": false,
+       "allow_view": true,
+       "allow_fine_tuning": false,
+       "organization": "*",
+       "group": null,
+       "is_blocking": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "workspace_meta": {
+  "built_ts": "2026-09-01T19:03:02.041058+00:00",
+  "task": "51_Argmax_over_a_dimension.py",
+  "task_source": "~/cuda-agent-testbed/phase1/level1/51_Argmax_over_a_dimension.py",
+  "template": "~/cuda-agent-testbed/agent_workdir",
+  "level1": "~/cuda-agent-testbed/phase1/level1",
+  "skill_adaptations": [
+   {
+    "from": "sudo python3 -m utils.verification",
+    "to": "python3 -m utils.verification"
+   },
+   {
+    "from": "sudo python3 -m utils.profiling",
+    "to": "python3 -m utils.profiling"
+   },
+   {
+    "from": "TORCH_CUDA_ARCH_LIST=9.0 bash utils/compile.sh",
+    "to": "bash utils/compile.sh"
+   }
+  ],
+  "builder": "phase2_workspace.py"
+ },
+ "endpoint_state_before_official_timing": {
+  "ok": true,
+  "models": {
+   "object": "list",
+   "data": [
+    {
+     "id": "qwen38-27b-unsloth-nvfp4",
+     "object": "model",
+     "created": 1788290507,
+     "owned_by": "vllm",
+     "root": "unsloth/Qwen3.8-27B-NVFP4",
+     "parent": null,
+     "max_model_len": 262144,
+     "permission": [
+      {
+       "id": "modelperm-b37cb712c1ae6713",
+       "object": "model_permission",
+       "created": 1788290507,
+       "allow_create_engine": false,
+       "allow_sampling": true,
+       "allow_logprobs": true,
+       "allow_search_indices": false,
+       "allow_view": true,
+       "allow_fine_tuning": false,
+       "organization": "*",
+       "group": null,
+       "is_blocking": false
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "stop_reason": "cap_reached",
+ "iterations_used": 8,
+ "compile_attempts": 8,
+ "verify_ever_passed": true,
+ "last_profiling_output": "Torch Baseline: 43603.508us, Torch Compile: 44694.776us, CUDA Extension: 80203.258us\n",
+ "wall_s": 1187.4,
+ "end_ts": "2026-09-01T19:22:48.873934+00:00",
+ "official_timing": "collected"
+}

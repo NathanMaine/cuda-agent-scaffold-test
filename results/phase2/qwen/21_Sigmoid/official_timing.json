@@ -1,0 +1,22 @@
+{
+ "task": "21_Sigmoid.py",
+ "seed": 42,
+ "method": "cuda_events, warmup 10, 3 reps x 100 iters (Phase 1 method)",
+ "torch": "2.11.0+cu130",
+ "cuda": "13.0",
+ "gpu": "NVIDIA GB10",
+ "measured_ts": "2026-09-01T13:27:45-0500",
+ "max_abs_diff": 1.1920928955078125e-07,
+ "eager_ms": [
+  52.2615966796875,
+  52.291826171875,
+  52.2531787109375
+ ],
+ "kernel_ms": [
+  51.65921875,
+  51.6366748046875,
+  51.64291015625
+ ],
+ "eager_mean_ms": 52.2688671875,
+ "kernel_mean_ms": 51.64626790364583
+}

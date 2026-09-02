@@ -1,0 +1,28 @@
+=== RUN_DAY_START  ===
+python 3.12.3
+torch 2.11.0+cu130
+cuda_runtime 13.0
+gpu NVIDIA GB10
+driver: 595.84
+nvcc: 
+ninja: 
+endpoint: {"object":"list","data":[{"id":"qwen38-27b-unsloth-nvfp4","object":"model","created":1788282054,"owned_by":"vllm","root":"unsloth/Qwen3.8-27B-NVFP4","parent":null,"max_model_len":262144,"permission":[{"id":"modelperm-be7f0b195dd0f35f","object":"model_permission","created":1788282054,"allow_create_en
+model_revision: 9e3d73c76eddb75f795cc24ccfbc5affe41c66bd
+claude_code: 2.1.101 (Claude Code)
+claude_model_flag: opus
+=== RUN_DAY_START addendum (nvcc and ninja need explicit PATH) ===
+nvcc: Build cuda_13.0.r13.0/compiler.36424714_0
+ninja: 1.13.0.git.kitware.jobserver-pipe-1
+endpoint: {"object":"list","data":[{"id":"qwen38-27b-unsloth-nvfp4","object":"model","created":1788282198,"owned_by":"vllm","root":"unsloth/Qwen3.8-27B-NVFP4","parent":null,"max_model_len":262144,"permission":[
+model_revision: 9e3d73c76eddb75f795cc24ccfbc5affe41c66bd
+=== RUN_DAY_END 2026-09-01T18:45:35-0500 ===
+python 3.12.3
+torch 2.11.0+cu130
+cuda_runtime 13.0
+driver: 595.84
+nvcc: Build cuda_13.0.r13.0/compiler.36424714_0
+ninja: 1.13.0.git.kitware.jobserver-pipe-1
+endpoint: {"object":"list","data":[{"id":"qwen38-27b-unsloth-nvfp4","object":"model","created":1788306336,"owned_by":"vllm","root":"unsloth/Qwen3.8-27B-NVFP4","parent":null,"max_model_len":262144,"permission":[
+model_revision: 57926baca9a82b4d6906b43f2750d55315f5b10f
+claude_code: 2.1.101 (Claude Code)
+claude_model_flag: opus

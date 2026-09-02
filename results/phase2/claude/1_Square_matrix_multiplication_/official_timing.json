@@ -1,0 +1,22 @@
+{
+ "task": "1_Square_matrix_multiplication_.py",
+ "seed": 42,
+ "method": "cuda_events, warmup 10, 3 reps x 100 iters (Phase 1 method)",
+ "torch": "2.11.0+cu130",
+ "cuda": "13.0",
+ "gpu": "NVIDIA GB10",
+ "measured_ts": "2026-09-01T15:52:31-0500",
+ "max_abs_diff": 0.057861328125,
+ "eager_ms": [
+  7.674579467773437,
+  7.67060546875,
+  7.682919921875
+ ],
+ "kernel_ms": [
+  3.476888427734375,
+  3.4518328857421876,
+  3.4326931762695314
+ ],
+ "eager_mean_ms": 7.676034952799479,
+ "kernel_mean_ms": 3.4538048299153647
+}

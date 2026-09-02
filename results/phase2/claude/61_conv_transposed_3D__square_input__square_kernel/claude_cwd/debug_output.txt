@@ -1,0 +1,64 @@
+VERIFY_RESULTS:
+TCO=NOT_FOUND
+TCI=NOT_FOUND
+const_bool_valid=True
+syncthreads=True
+SMEM: extern __shared__ float smem[];
+SMEM: smem[i] = weight[((ci * C_out + co) * K + kd) * K * K + kh * K + kw];
+SMEM: smem[i] = 0.0f;
+SMEM: acc[co_l] += inp_val * smem[smem_base + co_l];
+BIND_REGISTER=True
+BIND_NO_PYBIND11=True
+MODEL_CUDA_EXT=True
+MODEL_NO_JIT=True
+
+FIRST_50_LINES:
+#include <cuda_runtime.h>
+
+#define BLOCK 256
+#define TCO 16
+#define TCI 8
+
+template<int K>
+__global__ void conv_transpose3d_kernel(
+    const float* __restrict__ input,
+    const float* __restrict__ weight,
+    float* __restrict__ output,
+    const int C_in, const int C_out,
+    const int D_in, const int H_in, const int W_in,
+    const int D_out, const int H_out, const int W_out,
+    const int stride, const int padding
+) {
+    extern __shared__ float smem[];
+    const int K3 = K * K * K;
+    const int smem_size = TCI * K3 * TCO;
+
+    const int co_base = blockIdx.y * TCO;
+    const int n = blockIdx.z;
+
+    const int total_spatial = D_out * H_out * W_out;
+    const int sid = blockIdx.x * BLOCK + threadIdx.x;
+    const bool valid = (sid < total_spatial);
+
+    int od = 0, oh = 0, ow = 0;
+    if (valid) {
+        od = sid / (H_out * W_out);
+        int rem = sid % (H_out * W_out);
+        oh = rem / W_out;
+        ow = rem % W_out;
+    }
+
+    float acc[TCO];
+    #pragma unroll
+    for (int i = 0; i < TCO; i++) acc[i] = 0.0f;
+
+    for (int ci_base = 0; ci_base < C_in; ci_base += TCI) {
+        __syncthreads();
+        for (int i = threadIdx.x; i < smem_size; i += BLOCK) {
+            int co_l = i % TCO;
+            int rem2 = i / TCO;
+            int k = rem2 % K3;
+            int ci_l = rem2 / K3;
+
+            int ci = ci_base + ci_l;
+            int co = co_base + co_l;

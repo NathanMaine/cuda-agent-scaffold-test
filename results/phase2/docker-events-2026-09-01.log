@@ -1,0 +1,12 @@
+# Filtered for publication: only events for the qwen3.8-27b-nvfp4 container are retained.
+# Health-check noise from unrelated local containers was removed. Full log kept privately.
+2026-09-01 13:58:21 LOGGER stream (re)started pid=974949
+1788289165 exec_create: echo tripwire-test-ok 973da0fbc44f7c92e6ce2e8705a86afd25fffb802adc4ba3b03d0ea3118ba779 name=qwen3.8-27b-nvfp4 image=vllm/vllm-openai:nightly-aarch64
+1788289165 exec_start: echo tripwire-test-ok 973da0fbc44f7c92e6ce2e8705a86afd25fffb802adc4ba3b03d0ea3118ba779 name=qwen3.8-27b-nvfp4 image=vllm/vllm-openai:nightly-aarch64
+1788289165 exec_die 973da0fbc44f7c92e6ce2e8705a86afd25fffb802adc4ba3b03d0ea3118ba779 name=qwen3.8-27b-nvfp4 image=vllm/vllm-openai:nightly-aarch64
+1788307433 exec_create: sh -c pid=$(pgrep -f EngineCore | head -1); echo ENGINE_PID=$pid; ls -l /proc/$pid/fd 2>/dev/null | grep -o "snapshots/[0-9a-f]*" | sort -u | head -3; ls -l /proc/$pid/map_files 2>/dev/null | grep -o "snapshots/[0-9a-f]*" | sort -u | head -3 973da0fbc44f7c92e6ce2e8705a86afd25fffb802adc4ba3b03d0ea3118ba779 name=qwen3.8-27b-nvfp4 image=vllm/vllm-openai:nightly-aarch64
+1788307433 exec_start: sh -c pid=$(pgrep -f EngineCore | head -1); echo ENGINE_PID=$pid; ls -l /proc/$pid/fd 2>/dev/null | grep -o "snapshots/[0-9a-f]*" | sort -u | head -3; ls -l /proc/$pid/map_files 2>/dev/null | grep -o "snapshots/[0-9a-f]*" | sort -u | head -3 973da0fbc44f7c92e6ce2e8705a86afd25fffb802adc4ba3b03d0ea3118ba779 name=qwen3.8-27b-nvfp4 image=vllm/vllm-openai:nightly-aarch64
+1788307433 exec_die 973da0fbc44f7c92e6ce2e8705a86afd25fffb802adc4ba3b03d0ea3118ba779 name=qwen3.8-27b-nvfp4 image=vllm/vllm-openai:nightly-aarch64
+1788307462 exec_create: sh -c for p in /proc/[0-9]*; do ls -l $p/fd $p/map_files 2>/dev/null; done | grep -o "snapshots/[0-9a-f]*" | sort -u 973da0fbc44f7c92e6ce2e8705a86afd25fffb802adc4ba3b03d0ea3118ba779 name=qwen3.8-27b-nvfp4 image=vllm/vllm-openai:nightly-aarch64
+1788307462 exec_start: sh -c for p in /proc/[0-9]*; do ls -l $p/fd $p/map_files 2>/dev/null; done | grep -o "snapshots/[0-9a-f]*" | sort -u 973da0fbc44f7c92e6ce2e8705a86afd25fffb802adc4ba3b03d0ea3118ba779 name=qwen3.8-27b-nvfp4 image=vllm/vllm-openai:nightly-aarch64
+1788307463 exec_die 973da0fbc44f7c92e6ce2e8705a86afd25fffb802adc4ba3b03d0ea3118ba779 name=qwen3.8-27b-nvfp4 image=vllm/vllm-openai:nightly-aarch64

@@ -1,0 +1,32 @@
+PHASE2_QWEN_START 2026-09-01T12:00:55-05:00
+=== TASK 1_Square_matrix_multiplication_.py ===
+{"task": "1_Square_matrix_multiplication_.py", "stop_reason": "driver_declared_done", "iterations": 3, "taskdir": "~/cuda-agent-testbed/phase2/results/qwen/1_Square_matrix_multiplication_"}
+=== EXIT 0 for 1_Square_matrix_multiplication_.py ===
+=== TASK 11_4D_tensor_matrix_multiplication.py ===
+{"task": "11_4D_tensor_matrix_multiplication.py", "stop_reason": "driver_declared_done", "iterations": 7, "taskdir": "~/cuda-agent-testbed/phase2/results/qwen/11_4D_tensor_matrix_multiplication"}
+=== EXIT 0 for 11_4D_tensor_matrix_multiplication.py ===
+=== TASK 21_Sigmoid.py ===
+{"task": "21_Sigmoid.py", "stop_reason": "infra_failure", "iterations": 5, "taskdir": "~/cuda-agent-testbed/phase2/results/qwen/21_Sigmoid"}
+=== EXIT 1 for 21_Sigmoid.py ===
+=== TASK 31_ELU.py ===
+{"task": "31_ELU.py", "error": "RuntimeError: endpoint down at task start: {'ok': False, 'error': '<urlopen error [Errno 111] Connection refused>'}"}
+=== EXIT 1 for 31_ELU.py ===
+=== TASK 41_Max_Pooling_1D.py ===
+{"task": "41_Max_Pooling_1D.py", "error": "RuntimeError: endpoint down at task start: {'ok': False, 'error': '<urlopen error [Errno 111] Connection refused>'}"}
+=== EXIT 1 for 41_Max_Pooling_1D.py ===
+=== TASK 51_Argmax_over_a_dimension.py ===
+{"task": "51_Argmax_over_a_dimension.py", "error": "RuntimeError: endpoint down at task start: {'ok': False, 'error': '<urlopen error [Errno 111] Connection refused>'}"}
+=== EXIT 1 for 51_Argmax_over_a_dimension.py ===
+=== TASK 61_conv_transposed_3D__square_input__square_kernel.py ===
+{"task": "61_conv_transposed_3D__square_input__square_kernel.py", "error": "RuntimeError: endpoint down at task start: {'ok': False, 'error': '<urlopen error [Errno 111] Connection refused>'}"}
+=== EXIT 1 for 61_conv_transposed_3D__square_input__square_kernel.py ===
+=== TASK 71_conv_transposed_2D__asymmetric_input__square_kernel.py ===
+{"task": "71_conv_transposed_2D__asymmetric_input__square_kernel.py", "error": "RuntimeError: endpoint down at task start: {'ok': False, 'error': '<urlopen error [Errno 111] Connection refused>'}"}
+=== EXIT 1 for 71_conv_transposed_2D__asymmetric_input__square_kernel.py ===
+=== TASK 81_conv_transposed_2D_asymmetric_input_square_kernel___dilated____padded____strided__.py ===
+{"task": "81_conv_transposed_2D_asymmetric_input_square_kernel___dilated____padded____strided__.py", "error": "RuntimeError: endpoint down at task start: {'ok': False, 'error': '<urlopen error [Errno 111] Connection refused>'}"}
+=== EXIT 1 for 81_conv_transposed_2D_asymmetric_input_square_kernel___dilated____padded____strided__.py ===
+=== TASK 91_cumsum_reverse.py ===
+{"task": "91_cumsum_reverse.py", "error": "RuntimeError: endpoint down at task start: {'ok': False, 'error': '<urlopen error [Errno 111] Connection refused>'}"}
+=== EXIT 1 for 91_cumsum_reverse.py ===
+PHASE2_QWEN_DONE 1294s

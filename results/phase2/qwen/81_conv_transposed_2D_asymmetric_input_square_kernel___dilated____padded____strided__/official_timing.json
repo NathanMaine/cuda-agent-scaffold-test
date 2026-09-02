@@ -1,0 +1,22 @@
+{
+ "task": "81_conv_transposed_2D_asymmetric_input_square_kernel___dilated____padded____strided__.py",
+ "seed": 42,
+ "method": "cuda_events, warmup 10, 3 reps x 100 iters (Phase 1 method)",
+ "torch": "2.11.0+cu130",
+ "cuda": "13.0",
+ "gpu": "NVIDIA GB10",
+ "measured_ts": "2026-09-01T15:20:26-0500",
+ "max_abs_diff": 0.00013443827629089355,
+ "eager_ms": [
+  12.169078369140625,
+  12.155592041015625,
+  12.158798828125
+ ],
+ "kernel_ms": [
+  223.24638671875,
+  223.21888671875,
+  223.1832421875
+ ],
+ "eager_mean_ms": 12.161156412760418,
+ "kernel_mean_ms": 223.21617187500001
+}
