@@ -13,6 +13,23 @@ aarch64, unified memory).
 - Project page: https://cuda-agent.github.io/
 - Benchmark: KernelBench, https://github.com/ScalingIntelligence/KernelBench
 
+<!-- current-status:start -->
+## Current status (2026-12-27)
+
+**Changed in this update**
+
+- The two Phase 2 runner scripts had a placeholder that was a shell syntax error. They now read the `SPARK` variable.
+- Updated `.gitignore`.
+
+**Checked**
+
+- The shell and Python files parse, and the runners stop with a message when `SPARK` is not set.
+
+**Not checked**
+
+- The benchmark runs. They need an NVIDIA GPU.
+<!-- current-status:end -->
+
 ## The claim, and the hole in it
 
 The paper's headline is big: an RL-trained model that beats torch.compile on
