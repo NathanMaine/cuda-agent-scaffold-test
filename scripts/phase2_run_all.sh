@@ -10,7 +10,7 @@
 set -uo pipefail
 cd "$(dirname "$0")"
 
-SPARK=<user>@<spark-lan-ip>
+SPARK="${SPARK:?set SPARK to user@host of your DGX Spark}"
 RESULTS=../results/phase2
 VERSIONS=$RESULTS/versions-$(date +%F).txt
 mkdir -p "$RESULTS"

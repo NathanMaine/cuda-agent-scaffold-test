@@ -4,7 +4,7 @@
 set -uo pipefail
 cd "$(dirname "$0")/.."
 
-SPARK=<user>@<spark-lan-ip>
+SPARK="${SPARK:?set SPARK to user@host of your DGX Spark}"
 mkdir -p results/phase2
 
 rsync -a --exclude build --exclude __pycache__ --exclude claude_cwd \
