@@ -143,6 +143,14 @@ Everything is here except two large artifacts, referenced by identity:
 Start with [docs/spark-vllm-qwen38/RUNBOOK.md](docs/spark-vllm-qwen38/RUNBOOK.md),
 then the runners in [scripts/](scripts/).
 
+The Phase 2 runners reach the Spark over SSH and stop at once unless `SPARK` is
+set to the `user@host` of your own DGX Spark:
+
+```bash
+SPARK=user@spark-host bash scripts/phase2_run_all.sh
+SPARK=user@spark-host bash scripts/phase2_pull_results.sh
+```
+
 ## Limitations (short form)
 
 Ten of one hundred Level-1 tasks; one GPU (DGX Spark GB10); fp32, TF32 off; one
